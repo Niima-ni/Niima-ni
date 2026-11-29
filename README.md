@@ -1,16 +1,23 @@
-## Hi there 👋
+# Niama Laaouan
 
-<!--
-**Niima-ni/Niima-ni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante ingénieure à l’EMSI, spécialisée en Développement Digital
+et Systèmes d’Information. Je recherche un stage PFE en développement
+Full Stack à partir de février 2027.
 
-Here are some ideas to get you started:
+## Projets sélectionnés
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### SmartPump  -2026
+J’ai conçu et développé une application de maintenance préventive des
+pompes à eau avec planification des tournées, saisie des relevés et
+détection automatique des anomalies par seuil.
+**Technologies** — Jakarta EE, React, TypeScript, MySQL.
+
+### Portail fournisseurs  -2025
+J’ai développé un portail pour le suivi des appels d’offres, des
+demandes et des factures, avec des accès adaptés aux différents rôles.
+**Technologies** — Laravel, PHP, MySQL.
+
+### Gestion d’une boutique artisanale  -2025
+Application web de gestion du catalogue, des commandes et des stocks,
+avec un espace fournisseur et la génération de factures PDF.
+**Technologies** — PHP, MySQL.
