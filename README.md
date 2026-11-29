@@ -10,14 +10,14 @@ Full Stack à partir de février 2027.
 J’ai conçu et développé une application de maintenance préventive des
 pompes à eau avec planification des tournées, saisie des relevés et
 détection automatique des anomalies par seuil.
-**Technologies** — Jakarta EE, React, TypeScript, MySQL.
+**Technologies** : Jakarta EE, React, TypeScript, MySQL.
 
 ### Portail fournisseurs  -2025
 J’ai développé un portail pour le suivi des appels d’offres, des
 demandes et des factures, avec des accès adaptés aux différents rôles.
-**Technologies** — Laravel, PHP, MySQL.
+**Technologies** : Laravel, PHP, MySQL.
 
 ### Gestion d’une boutique artisanale  -2025
 Application web de gestion du catalogue, des commandes et des stocks,
 avec un espace fournisseur et la génération de factures PDF.
-**Technologies** — PHP, MySQL.
+**Technologies** : PHP, MySQL.
